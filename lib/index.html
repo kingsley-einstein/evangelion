@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="/css/desktop.css" media="screen and (min-width: 620px)">
+        <link rel="stylesheet" href="/css/mobile.css" media="screen and (max-width: 619px)">
+        <link rel="stylesheet" href="/font-awesome/css/font-awesome.css">
+        <title>Evangelion | Share the goodnews of the kingdom to all who care to know</title>
+    </head>
+    <body>
+        <div id="head-links" class="head-links-mobile">
+            <ul>
+                <li><a href="login">Sign In</a></li>
+                <li><a href="register">Sign Up</a></li>
+            </ul>
+        </div>
+        <div id="sign-in-modal" class="modal">
+            <span id="close-sign-in-modal" class="close">
+                &times;
+            </span>
+            <div class="custom-material-form-group">
+                <form id="signInForm">
+                    <input type="email" placeholder="Email" id="email_signin">
+                    <input type="password" placeholder="Password" id="password_signin">
+                    <button type="submit">Sign In</button>
+                </form>
+            </div>
+        </div>
+         <div id="sign-up-modal" class="modal">
+            <span id="close-sign-up-modal" class="close">
+                &times;
+            </span>
+            <div class="custom-material-form-group">
+                <form id="signUpForm">
+                    <input type="email" placeholder="Enter your email" id="email_signup">
+                    <input type="text" placeholder="Enter your username" id="username_signup">
+                    <input type="password" placeholder="Enter your password" id="password_signup">
+                    <button type="submit">Sign Up</button>
+                </form>
+                </div>
+                </div>
+        <div id="container">
+            <div class="navbar" id="navbar">
+                <div class="navbar-item-to-left">
+                    <button id="hamburger">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </button>
+                </div>
+                <div class="navbar-item-to-center"></div>
+                <div class="navbar-item-to-right">
+                    <ul>
+                        <li><a href="#" id="sign-in">Sign In</a></li>
+                        <li><a href="#" id="sign-up" class="button">Sign Up</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="center">
+                <div>Evangelion is a platform to discuss God's word and bask in the light of worship. Share and discuss bible verses, upload pictures and reminisce past events of God's goodness.</div>  
+            </div>
+            <div class="icon-div">
+                <div class="flex-item">
+                    <img src="/img/bible.png" alt="img"/>
+                    <div>
+                        Sharing the word.
+                    </div>
+                </div>
+                <div class="flex-item">
+                    <img src="/img/dove.png" alt="img"/>
+                    <div>
+                        Letting the Spirit lead.
+                    </div>
+                </div>
+                <div class="flex-item">
+                    <img src="/img/worship.png" alt="img"/>
+                    <div>
+                        Congregating in harmony.
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-navbar">
+                <div>&copy; 2018. Built by Kingsley Victor.</div>
+            </div>
+        </div>
+        <script src="/js/modals.js"></script>
+        <script src="/js/sw-register.js"></script>
+        <script src="/js/hamburger.js"></script>
+        <script src="/js/_fetch.js"></script>
+        <script>
+            window.addEventListener('load', (event) => {
+                console.log(document.childNodes);
+            });
+        </script>
+    </body>
+</html>
